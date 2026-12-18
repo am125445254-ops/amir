@@ -1,0 +1,6 @@
+{
+  "name": "AMIR MOBILE | امیر موبایل",
+  "description": "فروشگاه اینترنتی تخصصی گوشی موبایل امیر موبایل — خرید جدیدترین گوشی‌های اپل، سامسونگ، شیائومی، پوکو، آنر و موتورولا با گارانتی ۱۸ ماهه و کد رجیستری همتا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
